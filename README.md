@@ -1,3 +1,4 @@
+
 # 🚀 AI Startup Analyzer
 
 An AI-powered Startup Analyzer built using Python, Streamlit, CrewAI, LangChain, Gemini, and Pandas.
@@ -100,3 +101,5 @@ Business Insights & Recommendations
 
 Sankalp Dalal
 
+# basic-startup-analyzer
+AI-powered Startup Analyzer built with Streamlit, Pandas, CrewAI, and Gemini.
